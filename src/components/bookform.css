@@ -1,0 +1,84 @@
+/* Container */
+.bookform-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+  padding: 20px;
+}
+
+/* Card */
+.bookform-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.bookform-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+.bookform-card h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 5px rgba(118,75,162,0.5);
+  outline: none;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #764ba2;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background-color: #667eea;
+  transform: translateY(-2px);
+}

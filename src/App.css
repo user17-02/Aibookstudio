@@ -1,38 +1,104 @@
-.App {
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-right a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-right a:hover {
+  color: #ffcd3c;
+}
+
+.nav-right .active {
+  color: #ffcd3c;
+  border-bottom: 2px solid #ffcd3c;
+}
+
+/* Layout & Buttons */
+.container {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+button.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
   color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+button.btn:hover {
+  background: linear-gradient(90deg, #5a67d8, #6b46c1);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Flipbook preview */
+.preview-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.preview-page {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.preview-page img {
+  max-width: 220px;
+  display: block;
+  border-radius: 6px;
 }
